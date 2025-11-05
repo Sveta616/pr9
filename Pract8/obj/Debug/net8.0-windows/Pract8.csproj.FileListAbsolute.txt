@@ -1,0 +1,173 @@
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.cache
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.lref
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.g.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.exe
+C:\Users\Professional\Desktop\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.deps.json
+C:\Users\Professional\Desktop\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.runtimeconfig.json
+C:\Users\Professional\Desktop\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.dll
+C:\Users\Professional\Desktop\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.pdb
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.baml
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.g.resources
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfoInputs.cache
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfo.cs
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.csproj.CoreCompileInputs.cache
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.sourcelink.json
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.dll
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\refint\Pract8.dll
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.pdb
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.genruntimeconfig.cache
+C:\Users\Professional\Desktop\Pract8\Pract8\obj\Debug\net8.0-windows\ref\Pract8.dll
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.exe
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.deps.json
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.runtimeconfig.json
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.dll
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.pdb
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.cache
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.lref
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.baml
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.g.resources
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfoInputs.cache
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfo.cs
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.csproj.CoreCompileInputs.cache
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.dll
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\refint\Pract8.dll
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.pdb
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.genruntimeconfig.cache
+C:\Users\st310-09\Desktop\Маринина\Pract8\Pract8\obj\Debug\net8.0-windows\ref\Pract8.dll
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.exe
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.deps.json
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.runtimeconfig.json
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.dll
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\bin\Debug\net8.0-windows\Pract8.pdb
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.cache
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.lref
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.baml
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.g.resources
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfoInputs.cache
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfo.cs
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.csproj.CoreCompileInputs.cache
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.sourcelink.json
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.dll
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\refint\Pract8.dll
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.pdb
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\Pract8.genruntimeconfig.cache
+C:\Users\Professional\Desktop\Работы Мили\Pract8\Pract8\obj\Debug\net8.0-windows\ref\Pract8.dll
+C:\Users\Professional\Desktop\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.exe
+C:\Users\Professional\Desktop\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.deps.json
+C:\Users\Professional\Desktop\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.runtimeconfig.json
+C:\Users\Professional\Desktop\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.dll
+C:\Users\Professional\Desktop\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.pdb
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.cache
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.lref
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.g.resources
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfoInputs.cache
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfo.cs
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.csproj.CoreCompileInputs.cache
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.sourcelink.json
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.dll
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\refint\Pract8.dll
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.pdb
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.genruntimeconfig.cache
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\ref\Pract8.dll
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Styles\Theme\DarkTheme.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Styles\Theme\LightTheme.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\Professional\Desktop\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.dll.config
+C:\Users\Professional\Desktop\pr8-main\Pract8\obj\Debug\net8.0-windows\App.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.exe
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.dll.config
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.deps.json
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.runtimeconfig.json
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.dll
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\bin\Debug\net8.0-windows\Pract8.pdb
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Styles\Theme\DarkTheme.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Styles\Theme\LightTheme.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.cache
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8_MarkupCompile.lref
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\App.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\CreatePatientPage.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\EditPatientPage.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\PatientPage.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pages\RegPage.baml
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.g.resources
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfoInputs.cache
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.AssemblyInfo.cs
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.csproj.CoreCompileInputs.cache
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.dll
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\refint\Pract8.dll
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.pdb
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\Pract8.genruntimeconfig.cache
+C:\Users\zend\Documents\Visual Studio 2022\proekts\pr8-main\pr8-main\Pract8\obj\Debug\net8.0-windows\ref\Pract8.dll

@@ -1,0 +1,65 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="WindowBackground" Color="#1A121A"/>
+    <SolidColorBrush x:Key="TextForeground" Color="#F5E6F5"/>
+    <SolidColorBrush x:Key="CardBackground" Color="#2A1B2A"/>
+
+
+    <SolidColorBrush x:Key="MenuBackground" Color="#221522"/>
+    <SolidColorBrush x:Key="MenuForeground" Color="#F0D8F0"/>
+    <SolidColorBrush x:Key="MenuItemBackground" Color="#321D32"/>
+
+
+    <SolidColorBrush x:Key="InputBackground" Color="#372237"/>
+    <SolidColorBrush x:Key="InputForeground" Color="#F5E6F5"/>
+    <SolidColorBrush x:Key="InputBorder" Color="#4A2D4A"/>
+
+   
+    <SolidColorBrush x:Key="ButtonBackground" Color="#DB2777"/>
+    <SolidColorBrush x:Key="ButtonForeground" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ButtonBorder" Color="#BE185D"/>
+
+    
+    <SolidColorBrush x:Key="AddButtonBackground" Color="#A78BFA"/>
+    <SolidColorBrush x:Key="AddButtonForeground" Color="#1A121A"/>
+    <SolidColorBrush x:Key="AddButtonBorder" Color="#8B5CF6"/>
+
+
+    
+    
+    <SolidColorBrush x:Key="DeleteButtonBackground" Color="#F87171"/>
+    <SolidColorBrush x:Key="DeleteButtonForeground" Color="#1A121A"/>
+    <SolidColorBrush x:Key="DeleteButtonBorder" Color="#EF4444"/>
+
+   
+    
+    
+    
+    <SolidColorBrush x:Key="ButtonMouseOver" Color="#EC4899"/>
+    <SolidColorBrush x:Key="ButtonPressed" Color="#BE185D"/>
+    <SolidColorBrush x:Key="ButtonHoverBackground" Color="#EC4899"/>
+    <SolidColorBrush x:Key="ButtonHoverBorder" Color="#EC4899"/>
+    <SolidColorBrush x:Key="ButtonPressedBackground" Color="#BE185D"/>
+    <SolidColorBrush x:Key="ButtonPressedBorder" Color="#BE185D"/>
+    
+
+  
+    
+    <SolidColorBrush x:Key="AddButtonHover" Color="#C4B5FD"/>
+    <SolidColorBrush x:Key="AddButtonPressed" Color="#8B5CF6"/>
+    <SolidColorBrush x:Key="AddButtonHoverBackground" Color="#C4B5FD"/>
+    
+    <SolidColorBrush x:Key="AddButtonHoverBorder" Color="#C4B5FD"/>
+    <SolidColorBrush x:Key="AddButtonPressedBackground" Color="#8B5CF6"/>
+    <SolidColorBrush x:Key="AddButtonPressedBorder" Color="#8B5CF6"/>
+
+    
+    <SolidColorBrush x:Key="DeleteButtonHover" Color="#FCA5A5"/>
+    <SolidColorBrush x:Key="DeleteButtonPressed" Color="#EF4444"/>
+    <SolidColorBrush x:Key="DeleteButtonHoverBackground" Color="#FCA5A5"/>
+    <SolidColorBrush x:Key="DeleteButtonHoverBorder" Color="#FCA5A5"/>
+    
+    <SolidColorBrush x:Key="DeleteButtonPressedBackground" Color="#EF4444"/>
+    <SolidColorBrush x:Key="DeleteButtonPressedBorder" Color="#EF4444"/>
+</ResourceDictionary>

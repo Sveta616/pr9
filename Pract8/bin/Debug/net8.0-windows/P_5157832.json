@@ -1,0 +1,20 @@
+{
+  "Name": "dd",
+  "LastName": "dd",
+  "MiddleName": "ddd",
+  "Birthday": "0001-01-13T00:00:00",
+  "LastAppointment": "0001-01-01T00:00:00",
+  "PhoneNumber": "45",
+  "AppointmentStories": [
+    {
+      "Date": "2025-10-23T10:25:38.2937503+05:00",
+      "DoctorId": 12524,
+      "Diagnosis": "fg",
+      "Recommendations": "fh"
+    }
+  ],
+  "LastDoctor": 0,
+  "Diagnosis": "",
+  "Recomendations": "",
+  "Id": 5157832
+}

@@ -1,0 +1,72 @@
+﻿<Page x:Class="Pract8.Pages.AppointmentPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Pract8.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AppointmentPage" Background="{DynamicResource WindowBackground}">
+
+    <Grid Background="{DynamicResource WindowBackground}" Style="{DynamicResource PageGrid}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Прием пациента" Style="{DynamicResource BigText}"/>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+
+            <StackPanel>
+                <TextBlock Text="История приемов" Style="{DynamicResource CenterText}"/>
+                <ListView x:Name="AppointmentHistoryListView" Style="{DynamicResource TallList}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Style="{DynamicResource SmallMargin}">
+                                
+                                <StackPanel Style="{DynamicResource HorizontalPanel}">
+                                    <TextBlock Text="Дата: "/>
+                                    <TextBlock Text="{Binding Date}"/>
+                                </StackPanel>
+                                <StackPanel Style="{DynamicResource HorizontalPanel}">
+                                    
+                                    <TextBlock Text="Диагноз: "/>
+                                    <TextBlock Text="{Binding Diagnosis}" TextWrapping="Wrap"/>
+                                </StackPanel>
+                                <StackPanel Style="{DynamicResource HorizontalPanel}">
+                                    <TextBlock Text="Рекомендации: "/>
+                                    <TextBlock Text="{Binding Recommendations}" TextWrapping="Wrap"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1">
+                <TextBlock Text="Текущий" Style="{DynamicResource CurrentText}"/>
+                
+                <TextBlock Text="Пациент" Style="{DynamicResource LabelText}"/>
+                <TextBlock x:Name="PacientInfoText" Text="{Binding Id}" Style="{DynamicResource LabelText}"/>
+                <TextBlock Text="Диагноз" Style="{DynamicResource LabelText}"/>
+                <TextBox x:Name="DiagnosisTextBox" Style="{DynamicResource BigInput}"/>
+                <TextBlock Text="Рекомендации" Style="{DynamicResource LabelText}"/>
+                <TextBox x:Name="RecommendationsTextBox" Style="{DynamicResource BigInput}"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Style="{DynamicResource ButtonPanel}">
+            <Button Content="Сохранить прием" Click="SaveAppointmentBut_Click"/>
+            <Button Content="Изменить информацию о пациенте" Click="EditPatientBut_Click"/>
+            <Button Content="Назад" Click="BackBut_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>
